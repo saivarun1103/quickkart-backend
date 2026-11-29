@@ -1,6 +1,6 @@
 fastapi[standard]
 uvicorn[standard]
-sqlalchemy
+sqlalchemy[asyncio]
 psycopg2-binary
 python-multipart
 passlib[bcrypt]
